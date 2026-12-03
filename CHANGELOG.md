@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- Add `crossplane.azure.subnetId` to create the Azure storage private endpoint in a custom subnet, for clusters that don't use the default `<resourceGroup>-vnet/node-subnet`.
+
 ### Changed
 
 - Update architect to v10.18.0 (giantswarm/mimir-app#348)
