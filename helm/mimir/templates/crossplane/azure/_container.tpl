@@ -158,7 +158,7 @@ spec:
   forProvider:
     location: {{ .root.Values.crossplane.region }}
     resourceGroupName: {{ .root.Values.crossplane.azure.resourceGroup }}
-    subnetId: {{ printf "/subscriptions/%s/resourceGroups/%s/providers/Microsoft.Network/virtualNetworks/%s-vnet/subnets/node-subnet" (include "mimir.crossplane.azure.subscriptionId" .root) .root.Values.crossplane.azure.resourceGroup .root.Values.crossplane.azure.resourceGroup }}
+    subnetId: {{ .root.Values.crossplane.azure.subnetId | default (printf "/subscriptions/%s/resourceGroups/%s/providers/Microsoft.Network/virtualNetworks/%s-vnet/subnets/node-subnet" (include "mimir.crossplane.azure.subscriptionId" .root) .root.Values.crossplane.azure.resourceGroup .root.Values.crossplane.azure.resourceGroup) }}
     privateDnsZoneGroup:
       - name: default
         privateDnsZoneIdsRefs:
