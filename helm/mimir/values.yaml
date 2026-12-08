@@ -283,7 +283,7 @@ mimir:
 
     verticalAutoscaling:
       enabled: true
-      updateMode: Recreate
+      updateMode: Initial
       controlledValues: RequestsAndLimits
       mode: Auto
       # -- These values will be overriden in the config repos
@@ -292,7 +292,7 @@ mimir:
         memory: 2Gi
       maxAllowed:
         cpu: 1
-        memory: 10Gi
+        memory: 16Gi
 
   overrides_exporter:
     enabled: true
@@ -332,7 +332,7 @@ mimir:
         memory: 128Mi
       maxAllowed:
         cpu: 1
-        memory: 2Gi
+        memory: 6Gi
 
     securityContext:
       seccompProfile:
@@ -391,7 +391,7 @@ mimir:
 
     verticalAutoscaling:
       enabled: true
-      updateMode: Recreate
+      updateMode: Initial
       controlledValues: RequestsAndLimits
       mode: Auto
       minAllowed:
