@@ -121,7 +121,6 @@ Mimir common VerticalPodAutoscaler definition.
 Params:
   ctx        = . context
   component  = component name (used for containerName, resourceName, and labels)
-  containerName = container name, defaults to component (optional)
   memberlist = true if part of memberlist gossip ring (optional)
   targetKind = targetRef workload kind, defaults to "StatefulSet" (optional)
   vpa        = verticalAutoscaling values dict
@@ -139,7 +138,7 @@ metadata:
 spec:
   resourcePolicy:
     containerPolicies:
-    - containerName: {{ $.containerName | default $.component }}
+    - containerName: {{ $.component }}
       controlledValues: {{ .controlledValues | default "RequestsAndLimits" }}
       {{- with .minAllowed }}
       minAllowed:
