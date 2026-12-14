@@ -10,8 +10,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Changed
 
 - Apply resource recommendations to Mimir ingesters and the store-gateway at pod creation only.
-- Raise the memory ceiling of the Mimir ingester resource recommendations to 16Gi.
-- Raise the memory ceiling of the Mimir ruler resource recommendations to 6Gi.
 
 ## [0.32.0] - 2026-12-07
 

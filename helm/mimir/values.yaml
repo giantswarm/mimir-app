@@ -292,7 +292,7 @@ mimir:
         memory: 2Gi
       maxAllowed:
         cpu: 1
-        memory: 16Gi
+        memory: 10Gi
 
   overrides_exporter:
     enabled: true
@@ -332,7 +332,7 @@ mimir:
         memory: 128Mi
       maxAllowed:
         cpu: 1
-        memory: 6Gi
+        memory: 2Gi
 
     securityContext:
       seccompProfile:
