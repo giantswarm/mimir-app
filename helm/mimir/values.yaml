@@ -453,7 +453,7 @@ mimir:
     enabled: false
     verticalAutoscaling:
       enabled: false
-      updateMode: Recreate
+      updateMode: Initial
       controlledValues: RequestsAndLimits
       mode: Auto
       minAllowed:
@@ -468,7 +468,7 @@ mimir:
     enabled: false
     verticalAutoscaling:
       enabled: false
-      updateMode: Recreate
+      updateMode: Initial
       controlledValues: RequestsAndLimits
       mode: Auto
       minAllowed:
@@ -483,7 +483,7 @@ mimir:
     enabled: false
     verticalAutoscaling:
       enabled: false
-      updateMode: Recreate
+      updateMode: Initial
       controlledValues: RequestsAndLimits
       mode: Auto
       minAllowed:
@@ -498,7 +498,7 @@ mimir:
     enabled: false
     verticalAutoscaling:
       enabled: false
-      updateMode: Recreate
+      updateMode: Initial
       controlledValues: RequestsAndLimits
       mode: Auto
       minAllowed:
