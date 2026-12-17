@@ -25,24 +25,28 @@ mimir:
     enabled: true
     verticalAutoscaling:
       enabled: true
+      minAllowed: ~
       maxAllowed: ~
 
   index-cache:
     enabled: true
     verticalAutoscaling:
       enabled: true
+      minAllowed: ~
       maxAllowed: ~
 
   metadata-cache:
     enabled: true
     verticalAutoscaling:
       enabled: true
+      minAllowed: ~
       maxAllowed: ~
 
   results-cache:
     enabled: true
     verticalAutoscaling:
       enabled: true
+      minAllowed: ~
       maxAllowed: ~
 
 kedaAutoscaling:
