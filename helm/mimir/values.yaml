@@ -283,7 +283,7 @@ mimir:
 
     verticalAutoscaling:
       enabled: true
-      updateMode: Initial
+      updateMode: InPlaceOrRecreate
       controlledValues: RequestsAndLimits
       mode: Auto
       # -- These values will be overriden in the config repos
@@ -323,8 +323,8 @@ mimir:
 
     verticalAutoscaling:
       enabled: true
-      # -- ruler restarts break alert continuity, so we prefer to avoid them.
-      updateMode: Initial
+      # -- ruler restarts break alert continuity, so the VPA resizes the ruler in place.
+      updateMode: InPlaceOrRecreate
       controlledValues: RequestsAndLimits
       mode: Auto
       minAllowed:
@@ -391,7 +391,7 @@ mimir:
 
     verticalAutoscaling:
       enabled: true
-      updateMode: Initial
+      updateMode: InPlaceOrRecreate
       controlledValues: RequestsAndLimits
       mode: Auto
       minAllowed:
@@ -453,7 +453,7 @@ mimir:
     enabled: false
     verticalAutoscaling:
       enabled: false
-      updateMode: Initial
+      updateMode: InPlaceOrRecreate
       controlledValues: RequestsAndLimits
       mode: Auto
       minAllowed:
@@ -468,7 +468,7 @@ mimir:
     enabled: false
     verticalAutoscaling:
       enabled: false
-      updateMode: Initial
+      updateMode: InPlaceOrRecreate
       controlledValues: RequestsAndLimits
       mode: Auto
       minAllowed:
@@ -483,7 +483,7 @@ mimir:
     enabled: false
     verticalAutoscaling:
       enabled: false
-      updateMode: Initial
+      updateMode: InPlaceOrRecreate
       controlledValues: RequestsAndLimits
       mode: Auto
       minAllowed:
@@ -498,7 +498,7 @@ mimir:
     enabled: false
     verticalAutoscaling:
       enabled: false
-      updateMode: Initial
+      updateMode: InPlaceOrRecreate
       controlledValues: RequestsAndLimits
       mode: Auto
       minAllowed:
