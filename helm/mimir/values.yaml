@@ -456,12 +456,9 @@ mimir:
       updateMode: Recreate
       controlledValues: RequestsAndLimits
       mode: Auto
-      minAllowed:
-        cpu: 100m
-        memory: 500Mi
+      # -- maxAllowed memory defaults to round(allocatedMemory * 1.2) + 128 Mi: the upstream memcached size plus the memcached overhead.
       maxAllowed:
         cpu: 1000m
-        memory: 2Gi
 
   index-cache:
     # -- Specifies whether memcached based index-cache should be enabled
@@ -471,12 +468,9 @@ mimir:
       updateMode: Recreate
       controlledValues: RequestsAndLimits
       mode: Auto
-      minAllowed:
-        cpu: 100m
-        memory: 500Mi
+      # -- maxAllowed memory defaults to round(allocatedMemory * 1.2) + 128 Mi: the upstream memcached size plus the memcached overhead.
       maxAllowed:
         cpu: 1000m
-        memory: 2Gi
 
   metadata-cache:
     # -- Specifies whether memcached based metadata-cache should be enabled
@@ -486,12 +480,9 @@ mimir:
       updateMode: Recreate
       controlledValues: RequestsAndLimits
       mode: Auto
-      minAllowed:
-        cpu: 100m
-        memory: 500Mi
+      # -- maxAllowed memory defaults to round(allocatedMemory * 1.2) + 128 Mi: the upstream memcached size plus the memcached overhead.
       maxAllowed:
         cpu: 1000m
-        memory: 2Gi
 
   results-cache:
     # -- Specifies whether memcached based results-cache should be enabled
@@ -501,12 +492,9 @@ mimir:
       updateMode: Recreate
       controlledValues: RequestsAndLimits
       mode: Auto
-      minAllowed:
-        cpu: 100m
-        memory: 500Mi
+      # -- maxAllowed memory defaults to round(allocatedMemory * 1.2) + 128 Mi: the upstream memcached size plus the memcached overhead.
       maxAllowed:
         cpu: 1000m
-        memory: 2Gi
 
   # -- Setting for the Grafana Rollout Operator https://github.com/grafana/helm-charts/tree/main/charts/rollout-operator
   rollout_operator:

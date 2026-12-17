@@ -1,3 +1,8 @@
 {{- if and .Values.mimir.enabled (index .Values.mimir "results-cache" "enabled") }}
-{{- include "mimir.lib.verticalPodAutoscaler" (dict "ctx" $ "component" "results-cache" "vpa" (index .Values.mimir "results-cache" "verticalAutoscaling")) }}
+{{- /* round(allocatedMemory * 1.2) Mi is the upstream memcached size. 128Mi covers the memcached overhead, about 24Mi with a 10Mi cache. */}}
+{{- $maxMemory := "" }}
+{{- with (index .Values.mimir "results-cache" "allocatedMemory") }}
+{{- $maxMemory = printf "%dMi" (add (div (add (mul . 12) 5) 10) 128) }}
+{{- end }}
+{{- include "mimir.lib.verticalPodAutoscaler" (dict "ctx" $ "component" "results-cache" "containerName" "memcached" "defaultMaxMemory" $maxMemory "vpa" (index .Values.mimir "results-cache" "verticalAutoscaling")) }}
 {{- end }}
