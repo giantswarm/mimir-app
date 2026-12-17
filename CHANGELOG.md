@@ -11,6 +11,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Apply resource recommendations to every Mimir component in place, without restarting the pod when the node has room.
 
+### Fixed
+
+- Apply the cache VPA bounds to the `memcached` container. The memory ceiling defaults to the memcached size of the upstream chart plus 128Mi.
+
 ## [0.32.0] - 2026-12-07
 
 ### Added
